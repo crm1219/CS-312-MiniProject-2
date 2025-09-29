@@ -1,0 +1,31 @@
+body {
+    background-color: #E7F2EF;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Lavishly Yours", cursive;
+    font-size: 7em;
+    color:#19183B;
+}
+
+p {
+    text-align: center;
+    font-family: "Aref Ruqaa Ink", serif;
+    font-size: 1.2em;
+    color:#19183B;
+}
+
+label {
+    font-family: "Aref Ruqaa Ink", serif;
+    font-size: 1.2em;
+    color:#19183B;
+}
+
+.btn {
+    background-color: #708993;
+}
+
+.btn:hover {
+    background-color: #A1C2BD;
+}
